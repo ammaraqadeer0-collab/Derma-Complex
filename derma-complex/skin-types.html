@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skin Types | Derma Complex</title>
+  <meta name="description" content="Learn the five skin types, how to recognise yours and what each one needs.">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="skin-types">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Skin types</span>
+        <h1>Know your skin type</h1>
+        <p class="lead">Oily, dry, combination, sensitive or normal: each type needs something different. Learn the signs, then take the quiz.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid grid-5" data-render="skin-cards"></div>
+      </div>
+    </section>
+
+    <section class="section-alt" id="quiz">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Skin type selection guide</span>
+          <h2>Find your skin type in 4 questions</h2>
+          <p>Wash your face with a gentle cleanser, wait an hour without applying anything, then answer honestly.</p>
+        </div>
+        <form id="skin-quiz" class="quiz reveal" novalidate>
+          <fieldset>
+            <legend>1. An hour after washing, how does your skin feel?</legend>
+            <div class="options">
+              <label><input type="radio" name="q1" value="oily"> Shiny all over</label>
+              <label><input type="radio" name="q1" value="dry"> Tight or rough</label>
+              <label><input type="radio" name="q1" value="combination"> Shiny T-zone, normal cheeks</label>
+              <label><input type="radio" name="q1" value="sensitive"> Red, itchy or stinging</label>
+              <label><input type="radio" name="q1" value="normal"> Comfortable and balanced</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>2. How do your pores look?</legend>
+            <div class="options">
+              <label><input type="radio" name="q2" value="oily"> Large and visible everywhere</label>
+              <label><input type="radio" name="q2" value="dry"> Very small, almost invisible</label>
+              <label><input type="radio" name="q2" value="combination"> Larger on nose and forehead</label>
+              <label><input type="radio" name="q2" value="normal"> Small and even</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>3. How often do you get breakouts?</legend>
+            <div class="options">
+              <label><input type="radio" name="q3" value="oily"> Often</label>
+              <label><input type="radio" name="q3" value="combination"> Sometimes, mostly T-zone</label>
+              <label><input type="radio" name="q3" value="dry"> Rarely, but I get flaky patches</label>
+              <label><input type="radio" name="q3" value="normal"> Rarely</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>4. How does your skin react to new products?</legend>
+            <div class="options">
+              <label><input type="radio" name="q4" value="sensitive"> Often stings or turns red</label>
+              <label><input type="radio" name="q4" value="dry"> Usually feels like it needs more moisture</label>
+              <label><input type="radio" name="q4" value="oily"> Heavy products make me greasy</label>
+              <label><input type="radio" name="q4" value="normal"> Usually no problem</label>
+            </div>
+          </fieldset>
+          <button class="btn" type="submit">Show my result</button>
+          <div id="quiz-result" class="quiz-result" hidden aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">In detail</span>
+          <h2>Characteristics &amp; care focus</h2>
+        </div>
+        <div data-render="skin-details"></div>
+      </div>
+    </section>
+
+    <div class="container ad-wrap" data-render="ad" data-slot="content"></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

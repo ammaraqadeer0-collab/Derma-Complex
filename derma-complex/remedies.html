@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Remedies | Derma Complex</title>
+  <meta name="description" content="Gentle home remedies with ingredients, steps, benefits and precautions, filtered by skin type.">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="remedies">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Remedy library</span>
+        <h1>Gentle home remedies</h1>
+        <p class="lead">Simple recipes using everyday ingredients. Filter by skin type, then open a guide for steps, benefits and precautions.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filter-bar" data-target="#remedy-grid" data-empty="#remedy-empty" role="group" aria-label="Filter by skin type"></div>
+        <div id="remedy-grid" class="grid grid-3" data-render="remedies"></div>
+        <p id="remedy-empty" class="no-results" hidden>No remedies for this skin type yet.</p>
+        <div class="notice">
+          <strong>Before you try any remedy:</strong> patch test for 24–48 hours, use fresh ingredients and clean tools,
+          and never apply remedies to broken, infected or severely irritated skin.
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <div class="container" data-render="partner-picks" data-count="3" data-title="Prefer something ready-made?" data-sub="Not into DIY? These products from Pakistani brands suit the same skin types."></div>
+    </section>
+    <div class="container ad-wrap" data-render="ad" data-slot="content"></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
